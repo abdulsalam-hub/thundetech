@@ -31,7 +31,7 @@ export const Contact = () => {
       <section
         title="contact developer "
         id="contact"
-        className="h-screen relative max-w-7xl overflow-x-hidden  mx-auto w-full flex items-center justify-center py-0 "
+        className="h-screen relative max-w-7xl w-screen  overflow-x-hidden  mx-auto min-w-full  py-0 px-3 "
       >
         <Revalscroll>
           <div className="">
@@ -47,7 +47,7 @@ export const Contact = () => {
             <form
               title="request form section"
               action=""
-              className="space-y-6 w-screen md:w-2xl lg:w-4xl px-5 "
+              className="space-y-6 w-screen min-w-full sm:w-4xl  px-5 mx-auto sm:mt-6"
               onSubmit={handleSubmit}
             >
               <div className="relative">
@@ -66,7 +66,7 @@ export const Contact = () => {
                     setFormData({...formData, name: fv.target.value});
                   }}
                   required
-                  className="hover:shadow-[0_2px_8px_rgba(59,130,246,0.4)] w-full bg-white/5 border text-xl border-white/10 rounded px-4 py-3 text-white transition focus:outline-none focus:border-gray-900 focus:bg-blue-500/10 font-xl"
+                  className="focus:rounded-lg  hover:shadow-[0_2px_8px_rgba(59,130,246,0.4)] w-full bg-white/5 border text-xl border-white/10 rounded px-4 py-3 text-white transition focus:outline-none focus:border-gray-900 focus:bg-blue-500/10 font-xl"
                   placeholder="Name / Company..."
                 />
               </div>
@@ -80,7 +80,7 @@ export const Contact = () => {
                   onChange={(fv) => {
                     setFormData({...formData, email: fv.target.value});
                   }}
-                  className="outline-none h-full w-full peer focus:border-gray-900  autofill:bg-blue-500/10 in-autofill:bg-blue-500/10 focus:bg-blue-500/10 indent-[4ch] text-[clamp(1rem,2vw,1.2rem)]"
+                  className="focus:rounded-lg outline-none h-full w-full peer focus:border-gray-900  autofill:bg-blue-500/10 in-autofill:bg-blue-500/10 focus:bg-blue-500/10 indent-[4ch] text-[clamp(1rem,2vw,1.2rem)]"
                   placeholder=" your email"
                 />
                 <label
@@ -101,19 +101,20 @@ export const Contact = () => {
                   type="message"
                   id="message"
                   name="message"
+                  
                   value={formData.message}
                   onChange={(fv) => {
                     setFormData({...formData, message: fv.target.value});
                   }}
                   required
                   rows={4}
-                  className="hover:shadow-[0_2px_8px_rgba(255,255,246,0.2)] w-full bg-white/5 border text-[clamp(0.8rem,2vw,1rem)] tracking-wide border-white/10 rounded px-4 py-3 text-white transition focus:outline-none focus:border-gray-900 focus:bg-blue-300/10 font-xl"
+                  className=" hover:shadow-[0_2px_8px_rgba(255,255,246,0.2)] resize-none w-full bg-white/5 border text-[clamp(0.8rem,2vw,1rem)] tracking-wide border-white/10 rounded px-4 py-3 text-white transition focus:outline-none focus:border-gray-900 focus:bg-blue-300/10 font-xl"
                   placeholder="Drop a Message. . . "
                 />
               </div>
               <button
                 type="submit"
-                className="w-full cursor-pointer  bg-blue-500 text-center text-white px-6 py-3 rounded font-medium transition-all ease-in relative overflow-hidden hover:-translate-y-1/2 hover:shadow-[0_5px_8px_rgba(255,255,255,0.4)] border hover:border-gray-800"
+                className="w-full cursor-pointer  bg-blue-500 text-center text-white px-6 py-3 rounded font-medium transition-transform ease-in relative overflow-hidden hover:-translate-y-1 hover:shadow-[0_5px_8px_rgba(255,255,255,0.4)] border hover:border-gray-800"
               >
                 DELIVER
               </button>

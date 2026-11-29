@@ -9,7 +9,7 @@ const Footer=() =>
       <>
         <div
           title="developer warmth page"
-          className="relative w-full shadow-[4_2px_8px_rgba(59,130,246,0.4)] border-t-2 text-[rgb(255,255,255)] z-50 px-4 py-3 mt-20 bg-black-50"
+          className="relative w-full shadow-[4_2px_8px_rgba(59,130,246,0.4)] border-t-2 text-[rgb(255,255,255)] px-4 py-3 mt-20 bg-black-50"
         >
           <div className="text-center pb-2">
             <h5 className="text-justify bg-linear-to-r from-blue-500 to-gray-900 bg-clip-text text-transparent leading-right">
@@ -51,7 +51,7 @@ const Footer=() =>
                     className="w-8 h-8  rounded-full bg-clip-text bg-blue-500 shadow-[0_2px_8px_rgba(59,130,246,0.5)] p-1 transition-all hover:-translate-y-1 hover:border"
                   />
                 </a>
-                <a href="https://wa.me/+2348158605740" target="self">
+                <a href="https://wa.me/+2348021289677" target="self">
                   <img
                     src={wat}
                     alt="whatsapp me link"

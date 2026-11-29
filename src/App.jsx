@@ -13,19 +13,20 @@ function App() {
   const [isMenu, setIsMenu] = useState(false);
 
   return (
-    <div className="site-shell min-h-screen text-slate-100">
-      <NavBar isMenu={isMenu} setIsMenu={setIsMenu} />
+<div className="site-shell min-h-screen text-slate-100" >
+        <NavBar isMenu={isMenu} setIsMenu={setIsMenu} />
       <MobileMenu isMenu={isMenu} setIsMenu={setIsMenu} />
-      <main>
+      
+              <main>
         <Home />
         <About />
         <Service />
         <Project />
         <Contact />
       </main>
+
       <Footer />
     </div>
-  );
+  )
 }
-
 export default App;

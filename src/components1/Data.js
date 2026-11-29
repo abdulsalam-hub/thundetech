@@ -2,6 +2,14 @@ export const basicLists = ["HTML5", "CSS3", "JAVASCRIPT", "WEB API"];
 export const frontLists = ["CSS4", "TAILWINDCSS", "BOOTSTRAP", "SAAS"];
 export const advanced = ["React", "TYPESCRIPT", "REST API", "NEXT", "REDUX", "GIT", ];
 export const projects = [{
+    title: "NaijaShelf",
+    problem: "low SMSE's online presense",
+    solution: "created a community where firms can showcases there services",
+    impact: "dashboard ,review ,online listing card,payement,buisiness approval and complaint.",
+    tech: ["REACT", "tailwind", " paystack", "firebase", "cloudinary"],
+    live: "https://naijashelf.vercel.app",
+    github: "https://github.com/abdulsalam-hub/basic-"
+}, {
     title: " consultation website",
     problem: " no direct user to author messaging.",
     solution: "build a in-browser email contact.",
@@ -16,15 +24,23 @@ export const projects = [{
     problem: "no cart total ,poor loading time ",
     solution: "optimized UI with lazy loading, cart sum functionality",
     impact: " total number items in cart, reduced load time ",
-    tech: ["REACT", "TAILWINDCSS", "REDUX"],
+    tech: ["REACT", "TAILWINDCSS", "REDUX", "api"],
     live: "https://follymarket.vercel.app",
     github: "https://github.com/abdulsalam-hub/folly"
+}, {
+    title: "syntra translator ",
+    problem: "no live translator and multiple language",
+    solution: "add translation and multiple language detector ",
+    impact: " integrate libre and smart ui ",
+    tech: ["REACT", "tailwindcss", "libre", "typescript"],
+    live: "https://syntratranslate.vercel.app",
+    github: "https://github.com/abdulsalam-hub/syntra"
 }, {
     title: "task  management (focus)",
     problem: "lack of simply task focus productivity tool ",
     solution: "task manager with priority & due date",
-    impact: " total number items in cart, reduced load time ",
-    tech: ["react", "storage API "],
+    impact: " task dashboard,lifelong storage",
+    tech: ["react", "storage API", 'crud', ],
     live: "https://tasklog-place.vercel.app",
     github: "https://github.com/abdulsalam-hub/task-log"
 }, {
@@ -52,19 +68,11 @@ export const projects = [{
     live: "https://forbejobs.vercel.app",
     github: "https://github.com/abdulsalam-hub/forbejobs"
 }, {
-    title: "names of Allah ",
-    problem: "none available",
-    solution: " ",
-    impact: " build a simple centralized names of Allah",
-    tech: ["REACT", "CSS", ],
-    live: "https://al-hism.vercel.app/",
-    github: "https://github.com/abdulsalam-hub/al-hism"
-}, {
-    title: "syntra translator ",
-    problem: "no translator",
-    solution: "add translator ",
-    impact: " integrate google-x API ",
-    tech: ["REACT", "tailwind", " google-x-api"],
-    live: "https://syntratranslate.vercel.app",
-    github: "https://github.com/abdulsalam-hub/syntra"
+    title: "School website",
+    problem: "lack student database,and better parent management",
+    solution: "built database using security tool, aethestic design and good parent inquiry",
+    impact: "available database, and email form",
+    tech: ["REACT", "tailwind", "firebase", "map", ],
+    live: "https://kenfat.vercel.app",
+    github: "https://github.com/abdulsalam-hub/kenfat"
 }, ];
